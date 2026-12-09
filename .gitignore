@@ -1,0 +1,20 @@
+# Ambiente virtual do Python (cada pessoa cria o seu com o requirements.txt)
+.venv/
+venv/
+
+# Microdados brutos do INEP: muito grandes e disponíveis no site do INEP (ver README)
+1_dados_brutos/
+
+# Arquivos gerados automaticamente
+__pycache__/
+*.pyc
+.ipynb_checkpoints/
+
+# Configurações do editor (PyCharm, VS Code)
+.idea/
+.vscode/
+
+# Arquivos do sistema
+.DS_Store
+Thumbs.db
+desktop.ini
