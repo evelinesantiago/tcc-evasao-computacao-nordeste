@@ -18,3 +18,6 @@ __pycache__/
 .DS_Store
 Thumbs.db
 desktop.ini
+
+# Arquivos intermediários por ano (grandes demais para o GitHub)
+2_dados_tratados/por_ano/df_nordeste_202*.csv

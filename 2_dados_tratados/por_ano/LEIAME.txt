@@ -1,0 +1,1 @@
+df_nordeste_AAAA.csv (um por ano, ja filtrados e com a localizacao corrigida) vao em por_ano/.
